@@ -2,6 +2,10 @@
 
 Small full-stack demo for sandbox safety.
 
+## Article
+
+- [Let AI Build Full-Stack Apps Safely with Docker Sandboxes](https://medium.com/@dorangao/let-ai-build-full-stack-apps-safely-with-docker-sandboxes-895de3635443?sk=91362a8b702452eeabbcfe52f4b47147)
+
 ## What is included
 
 - `api/`: FastAPI + Postgres notes CRUD
